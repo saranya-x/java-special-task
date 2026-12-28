@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class counter{
+public class Counter{
 
     static int calculateBoxes(int n) {
 
