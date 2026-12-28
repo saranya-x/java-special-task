@@ -1,5 +1,5 @@
 import java.util.Scanner;
-class Student {
+class Result {
     private int rollNumber;
     private String studentName;
     private int marks;
