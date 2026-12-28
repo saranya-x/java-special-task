@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-class Employee {
+class Salary {
     int employeeId;
     String employeeName;
     double basicSalary;
