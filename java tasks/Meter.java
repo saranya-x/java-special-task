@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class meter{
+public class Meter{
 
     static boolean isArmstrong(int number) {
 
