@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class recursion {
+public class Recur {
 
     static int calculateTotalPayment(int payment, int months) {
 
