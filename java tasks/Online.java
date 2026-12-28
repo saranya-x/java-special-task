@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-class Payment {
+class Online {
     void processPayment(double amount) {
         if (amount >= 1 && amount <= 1000000) {
             System.out.println("Payment Processing");
