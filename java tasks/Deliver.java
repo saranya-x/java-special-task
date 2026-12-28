@@ -1,36 +1,20 @@
 import java.util.Scanner;
-
-public class Deliver{
-
-    static int calculateDeliveryCharge(int distance) {
-
-        int fee = 0;
-
-        if(distance <= 3) {
-            fee = distance * 20;
-            System.out.println("Delivery Charge: " + fee);
+public class Delivery {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Delivery Distance: ");
+        int distance = sc.nextInt();
+        int charge = 0;
+        if (distance <= 3) {
+            charge = distance * 20;
         }
-        else if(distance <= 7) {
-            fee = 60 + (distance - 3) * 15;
-            System.out.println("Delivery Charge: " + fee);
+        else if (distance <= 7) {
+            charge = (3 * 20) + (distance - 3) * 15;
         }
         else {
-            fee = 120 + (distance - 7) * 10;
-            System.out.println("Delivery Charge: " + fee);
+            charge = (3 * 20) + (4 * 15) + (distance - 7) * 10;
         }
-
-        return fee;
-    }
-
-    public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        System.out.println("Enter distance:");
-        int distance = sc.nextInt();
-
-        calculateDeliveryCharge(distance);
-
+        System.out.println("Delivery Charge: " + charge);
         sc.close();
     }
 }
