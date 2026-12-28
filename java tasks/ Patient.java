@@ -25,7 +25,7 @@ class Patient {
         System.out.println(patientId + " " + patientName + " " + age);
     }
 }
-public class Task20HOSPITALPATIENT {
+public class Patient {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         ArrayList<Patient> patients = new ArrayList<>();
